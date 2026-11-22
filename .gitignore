@@ -1,0 +1,72 @@
+# ==========================================
+# GrainGuardian AI - Root .gitignore
+# ==========================================
+
+# --- Environment & Sensitive Files ---
+.env
+.env.*
+*.env
+*.env.*
+*.local
+!.env.example
+!backend/.env.example
+
+# --- Python & Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+backend/venv/
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node.js & Frontend ---
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+frontend/build/
+build/
+.oxlint-cache
+*.tsbuildinfo
+
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- IDE & Editor Files ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.user
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
